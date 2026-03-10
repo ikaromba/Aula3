@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hello_Word_GitHub")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf296f23fdc58921e4f75b25bbfa321c6965595a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+71caae95e0e740bbcff1dd24e7d4104d954712f7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hello_Word_GitHub")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hello_Word_GitHub")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
